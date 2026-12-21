@@ -1,0 +1,42 @@
+# Peptide Reconstitution & MW Reference
+
+> B2B / Research Use Only (RUO) static technical reference from EvoRx (Hong Kong) Technologies, Inc. It covers 14 research peptides with CAS identifiers, molecular formulas, nominal molecular weights, lyophilized storage notes, official product-page links, and a client-side reconstitution and molarity calculator.
+
+- Entity: EvoRx (Hong Kong) Technologies, Inc.
+- Primary domain: https://evorxtechnologies.com/
+- Canonical site: https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/
+- Repository: https://github.com/vuhadep99390-wq/peptide-reconstitution-mw-reference
+- Last reviewed: 2026-12-21
+
+## Dataset
+
+- [JSON dataset](https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/data/peptides.json)
+- [Reference table and calculator](https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/)
+- [README source](https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/README.md)
+
+## Product reference links
+
+- BPC-157 — CAS 137525-51-0; formula C62H98N16O22; MW 1419.53 g/mol — https://evorxtechnologies.com/products/bpc-157
+- TB-500 — CAS 885340-08-9; formula C38H68N10O14; MW 889.01 g/mol — https://evorxtechnologies.com/products/tb500
+- Retatrutide — CAS 2381089-83-2; formula C221H342N46O68; MW 4731.37 g/mol — https://evorxtechnologies.com/products/retatrutide
+- Tirzepatide — CAS 2023788-19-2; formula C225H348N48O68; MW 4813.45 g/mol — https://evorxtechnologies.com/products/tirzepatide
+- Semaglutide — CAS 910463-68-2; formula C187H291N45O59; MW 4113.58 g/mol — https://evorxtechnologies.com/products/semaglutide
+- GHK-Cu — CAS 89030-95-5; formula C14H22CuN6O4; MW 401.91 g/mol — https://evorxtechnologies.com/products/ghk-cu
+- MOTS-c (Human) — CAS 1627580-64-6; formula C101H152N28O22S2; MW 2174.62 g/mol — https://evorxtechnologies.com/products/mots-c
+- CJC-1295 (without DAC) — CAS 863288-34-0; formula C152H252N44O42; MW 3367.90 g/mol — https://evorxtechnologies.com/products/cjc-1295-no-dac
+- Ipamorelin — CAS 170851-70-4; formula C38H49N9O5; MW 711.85 g/mol — https://evorxtechnologies.com/products/ipamorelin
+- Epithalon — CAS 307297-39-8; formula C14H22N4O9; MW 390.35 g/mol — https://evorxtechnologies.com/products/epithalon
+- Tesamorelin — CAS 218949-48-5; formula C221H366N72O67S; MW 5135.90 g/mol — https://evorxtechnologies.com/products/tesamorelin
+- Cagrilintide — CAS 1415456-99-3; formula C194H312N54O59S2; MW 4409.01 g/mol — https://evorxtechnologies.com/products/cagrilintide
+- Semax — CAS 80714-61-0; formula C37H51N9O10S; MW 813.94 g/mol — https://evorxtechnologies.com/products/semax
+- GHRP-6 — CAS 87616-84-0; formula C46H56N12O6; MW 873.00 g/mol — https://evorxtechnologies.com/products/ghrp-6
+
+## Laboratory math
+
+- Concentration (mg/mL) = vial mass (mg) / diluent volume (mL)
+- Molarity (mM) = concentration (mg/mL) / MW (g/mol) × 1000
+- [Client-side calculator](https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/#calculator)
+
+## Use notice
+
+For laboratory research and analytical reference use only. Not for human or veterinary use. No medical, clinical, or dosing guidance is provided.

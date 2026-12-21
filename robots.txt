@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/sitemap.xml

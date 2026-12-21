@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "1.0",
+  "name": "Peptide Reconstitution & MW Reference",
+  "description": "B2B / Research Use Only (RUO) technical reference for 14 research peptides with CAS, formula, nominal molecular weight, lyophilized storage, and official product-page deep links.",
+  "entity": "EvoRx (Hong Kong) Technologies, Inc.",
+  "entityUrl": "https://evorxtechnologies.com/",
+  "repositoryUrl": "https://github.com/vuhadep99390-wq/peptide-reconstitution-mw-reference",
+  "canonicalUrl": "https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/",
+  "researchUseOnly": true,
+  "disclaimer": "For laboratory research and analytical reference use only. Not for human or veterinary use. No medical, clinical, or dosing guidance is provided.",
+  "lastReviewed": "2026-12-21",
+  "primaryDomain": "https://evorxtechnologies.com/",
+  "storageHandlingNote": "Lyophilized; store desiccated at −20 °C, protected from light.",
+  "peptides": [
+    {
+      "id": "bpc-157",
+      "name": "BPC-157",
+      "cas": "137525-51-0",
+      "formula": "C62H98N16O22",
+      "molecularWeight": 1419.53,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/bpc-157"
+    },
+    {
+      "id": "tb500",
+      "name": "TB-500",
+      "cas": "885340-08-9",
+      "formula": "C38H68N10O14",
+      "molecularWeight": 889.01,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/tb500"
+    },
+    {
+      "id": "retatrutide",
+      "name": "Retatrutide",
+      "cas": "2381089-83-2",
+      "formula": "C221H342N46O68",
+      "molecularWeight": 4731.37,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/retatrutide"
+    },
+    {
+      "id": "tirzepatide",
+      "name": "Tirzepatide",
+      "cas": "2023788-19-2",
+      "formula": "C225H348N48O68",
+      "molecularWeight": 4813.45,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/tirzepatide"
+    },
+    {
+      "id": "semaglutide",
+      "name": "Semaglutide",
+      "cas": "910463-68-2",
+      "formula": "C187H291N45O59",
+      "molecularWeight": 4113.58,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/semaglutide"
+    },
+    {
+      "id": "ghk-cu",
+      "name": "GHK-Cu",
+      "cas": "89030-95-5",
+      "formula": "C14H22CuN6O4",
+      "molecularWeight": 401.91,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/ghk-cu"
+    },
+    {
+      "id": "mots-c",
+      "name": "MOTS-c (Human)",
+      "cas": "1627580-64-6",
+      "formula": "C101H152N28O22S2",
+      "molecularWeight": 2174.62,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/mots-c"
+    },
+    {
+      "id": "cjc-1295-no-dac",
+      "name": "CJC-1295 (without DAC)",
+      "cas": "863288-34-0",
+      "formula": "C152H252N44O42",
+      "molecularWeight": 3367.9,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/cjc-1295-no-dac"
+    },
+    {
+      "id": "ipamorelin",
+      "name": "Ipamorelin",
+      "cas": "170851-70-4",
+      "formula": "C38H49N9O5",
+      "molecularWeight": 711.85,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/ipamorelin"
+    },
+    {
+      "id": "epithalon",
+      "name": "Epithalon",
+      "cas": "307297-39-8",
+      "formula": "C14H22N4O9",
+      "molecularWeight": 390.35,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/epithalon"
+    },
+    {
+      "id": "tesamorelin",
+      "name": "Tesamorelin",
+      "cas": "218949-48-5",
+      "formula": "C221H366N72O67S",
+      "molecularWeight": 5135.9,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/tesamorelin"
+    },
+    {
+      "id": "cagrilintide",
+      "name": "Cagrilintide",
+      "cas": "1415456-99-3",
+      "formula": "C194H312N54O59S2",
+      "molecularWeight": 4409.01,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/cagrilintide"
+    },
+    {
+      "id": "semax",
+      "name": "Semax",
+      "cas": "80714-61-0",
+      "formula": "C37H51N9O10S",
+      "molecularWeight": 813.94,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/semax"
+    },
+    {
+      "id": "ghrp-6",
+      "name": "GHRP-6",
+      "cas": "87616-84-0",
+      "formula": "C46H56N12O6",
+      "molecularWeight": 873.0,
+      "molecularWeightUnit": "g/mol",
+      "storageHandling": "Lyophilized; store desiccated at −20 °C, protected from light.",
+      "productUrl": "https://evorxtechnologies.com/products/ghrp-6"
+    }
+  ]
+}
