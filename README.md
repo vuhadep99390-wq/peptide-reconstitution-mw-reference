@@ -5,6 +5,8 @@
 **Entity:** [EvoRx (Hong Kong) Technologies, Inc.](https://evorxtechnologies.com/)  
 **Canonical site:** <https://vuhadep99390-wq.github.io/peptide-reconstitution-mw-reference/>  
 **Repository:** <https://github.com/vuhadep99390-wq/peptide-reconstitution-mw-reference>
+**Notion reference library:** [EvoRx Peptide Reference Library](https://app.notion.com/p/EvoRx-Peptide-Reference-Library-43d4a8f6bc008172a317cacf19c12f3b)  
+**Companion reference hub:** [EvoRx companion hub](https://sites.google.com/view/evorx/home)
 
 > **Research Use Only (RUO).** This reference is provided for laboratory research, analytical reference, and B2B technical information only. It is not for human or veterinary use. It does not provide medical, clinical, or dosing guidance.
 
@@ -266,7 +268,8 @@ Every product row above links to its exact official product detail page:
 
 ## Companion Reference
 
-Optional single cross-reference: [EvoRx companion hub](https://sites.google.com/view/evorx/home).
+- [EvoRx Peptide Reference Library (Notion)](https://app.notion.com/p/EvoRx-Peptide-Reference-Library-43d4a8f6bc008172a317cacf19c12f3b)
+- [EvoRx companion hub](https://sites.google.com/view/evorx/home)
 
 ---
 
