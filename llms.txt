@@ -1,6 +1,6 @@
 # Peptide Reconstitution & MW Reference
 
-> B2B / Research Use Only (RUO) static technical reference from EvoRx (Hong Kong) Technologies, Inc. It covers 14 research peptides with CAS identifiers, molecular formulas, nominal molecular weights, lyophilized storage notes, official product-page links, and a client-side reconstitution and molarity calculator.
+> B2B / Research Use Only (RUO) static technical reference from EvoRx (Hong Kong) Technologies, Inc. It covers 94 research products (80 live and 14 pre-release) with CAS identifiers, molecular formulas, nominal molecular weights, lyophilized storage notes, official product-page links, and a client-side reconstitution and molarity calculator.
 
 - Entity: EvoRx (Hong Kong) Technologies, Inc.
 - Primary domain: https://evorxtechnologies.com/
@@ -16,6 +16,8 @@
 
 ## Product reference links
 
+Products marked *(pre-release)* are scheduled for publication on 22, 23, or 24 December 2026 at 00:00 HKT; their links become active in those batches.
+
 - BPC-157 — CAS 137525-51-0; formula C62H98N16O22; MW 1419.53 g/mol — https://evorxtechnologies.com/products/bpc-157
 - TB-500 — CAS 885340-08-9; formula C38H68N10O14; MW 889.01 g/mol — https://evorxtechnologies.com/products/tb500
 - Retatrutide — CAS 2381089-83-2; formula C221H342N46O68; MW 4731.37 g/mol — https://evorxtechnologies.com/products/retatrutide
@@ -30,6 +32,86 @@
 - Cagrilintide — CAS 1415456-99-3; formula C194H312N54O59S2; MW 4409.01 g/mol — https://evorxtechnologies.com/products/cagrilintide
 - Semax — CAS 80714-61-0; formula C37H51N9O10S; MW 813.94 g/mol — https://evorxtechnologies.com/products/semax
 - GHRP-6 — CAS 87616-84-0; formula C46H56N12O6; MW 873.00 g/mol — https://evorxtechnologies.com/products/ghrp-6
+- NAD+ — CAS 53-84-9; formula C21H27N7O14P2; MW 663.43 g/mol — https://evorxtechnologies.com/products/nad-plus
+- AOD-9604 — CAS 221231-10-3; formula C78H123N23O23S2; MW 1815.10 g/mol — https://evorxtechnologies.com/products/aod9604
+- Selank — CAS 129954-34-3; formula C33H57N11O9; MW 751.87 g/mol — https://evorxtechnologies.com/products/selank
+- CJC-1295 (with DAC) — CAS 446262-90-4; formula C165H269N47O46; MW 3647.25 g/mol — https://evorxtechnologies.com/products/cjc-1295-dac
+- Sermorelin — CAS 86168-78-7; formula C149H246N44O42S; MW 3357.90 g/mol — https://evorxtechnologies.com/products/sermorelin
+- GHRP-2 — CAS 158861-67-7; formula C45H55N9O6; MW 818.00 g/mol — https://evorxtechnologies.com/products/ghrp-2
+- Hexarelin — CAS 140703-51-1; formula C47H58N12O6; MW 887.00 g/mol — https://evorxtechnologies.com/products/hexarelin
+- Thymosin Alpha 1 — CAS 62304-98-7; formula C129H215N33O55; MW 3108.30 g/mol — https://evorxtechnologies.com/products/thymosin-alpha-1
+- KPV — CAS 67727-97-3; formula C16H30N4O4; MW 342.43 g/mol — https://evorxtechnologies.com/products/kpv
+- LL-37 — CAS 154947-66-7; formula C205H340N60O53; MW 4493.30 g/mol — https://evorxtechnologies.com/products/ll-37
+- SS-31 (Elamipretide) — CAS 736992-21-5; formula C32H49N9O5; MW 639.80 g/mol — https://evorxtechnologies.com/products/ss-31
+- Liraglutide — CAS 204656-20-2; formula C172H265N43O51; MW 3751.20 g/mol — https://evorxtechnologies.com/products/liraglutide
+- Kisspeptin-10 — CAS 374675-21-5; formula C63H83N17O14; MW 1302.46 g/mol — https://evorxtechnologies.com/products/kisspeptin-10
+- Humanin — CAS 330936-69-1; formula C119H204N34O32S2; MW 2687.27 g/mol — https://evorxtechnologies.com/products/humanin
+- VIP — CAS 40077-57-4; formula C147H238N44O42S; MW 3325.85 g/mol — https://evorxtechnologies.com/products/vip
+- Oxytocin — CAS 50-56-6; formula C43H66N12O12S2; MW 1007.19 g/mol — https://evorxtechnologies.com/products/oxytocin
+- Mazdutide — CAS 2259884-03-0; formula C210H322N46O67; MW 4563.06 g/mol — https://evorxtechnologies.com/products/mazdutide
+- Bremelanotide (PT-141) — CAS 189691-06-3; formula C50H68N14O10; MW 1025.16 g/mol — https://evorxtechnologies.com/products/bremelanotide
+- Cibinetide (ARA-290) — CAS 1208243-50-8; formula C51H84N16O21; MW 1257.33 g/mol — https://evorxtechnologies.com/products/cibinetide
+- DSIP — CAS 62568-57-4; formula C35H48N10O15; MW 848.81 g/mol — https://evorxtechnologies.com/products/dsip
+- Dulaglutide — CAS 923950-08-7; formula C2646H4044N704O836S18; MW 59669.84 g/mol — https://evorxtechnologies.com/products/dulaglutide
+- FOXO4-DRI — CAS 2460055-10-9; formula C228H388N86O64; MW 5358.06 g/mol — https://evorxtechnologies.com/products/foxo4-dri
+- Gonadorelin — CAS 33515-09-2; formula C55H75N17O13; MW 1182.29 g/mol — https://evorxtechnologies.com/products/gonadorelin
+- IGF-1 LR3 — CAS 946870-92-4; formula C400H625N111O115S9; MW 9117.50 g/mol — https://evorxtechnologies.com/products/igf-1-lr3
+- Melanotan I — CAS 75921-69-6; formula C78H111N21O19; MW 1646.85 g/mol — https://evorxtechnologies.com/products/melanotan-i
+- Melanotan II — CAS 121062-08-6; formula C50H69N15O9; MW 1024.18 g/mol — https://evorxtechnologies.com/products/melanotan-ii
+- Orexin A — CAS 205640-90-0; formula C152H243N47O44S4; MW 3561.10 g/mol — https://evorxtechnologies.com/products/orexin-a
+- Orexin B — CAS 205640-91-1; formula C123H212N44O35S; MW 2899.34 g/mol — https://evorxtechnologies.com/products/orexin-b
+- PE-22-28 — CAS 1801959-12-5; formula C35H55N11O9; MW 773.88 g/mol — https://evorxtechnologies.com/products/pe-22-28
+- Survodutide — CAS 2805997-46-8; formula C192H289N47O61; MW 4231.63 g/mol — https://evorxtechnologies.com/products/survodutide
+- Teriparatide — CAS 52232-67-4; formula C181H291N55O51S2; MW 4117.72 g/mol — https://evorxtechnologies.com/products/teriparatide
+- Triptorelin Acetate — CAS 140194-24-7; formula C64H82N18O13·C2H4O2; MW 1371.50 g/mol — https://evorxtechnologies.com/products/triptorelin
+- 5-Amino-1MQ — CAS 42464-96-0; formula C10H11IN2; MW 295.12 g/mol — https://evorxtechnologies.com/products/5-amino-1mq
+- AICAR — CAS 2627-69-2; formula C9H14N4O5; MW 258.23 g/mol — https://evorxtechnologies.com/products/aicar
+- Adipotide (FTTP) — CAS 859216-15-2; formula C111H206N36O28S2; MW 2557.21 g/mol — https://evorxtechnologies.com/products/adipotide
+- AHK-CU — CAS 767286-83-9; formula C15H24CuN6O4; MW 415.93 g/mol — https://evorxtechnologies.com/products/ahk-cu
+- B7-33 — CAS 1818415-56-3; formula C131H229N41O36S; MW 2986.54 g/mol — https://evorxtechnologies.com/products/b7-33
+- Glutathione — CAS 70-18-8; formula C10H17N3O6S; MW 307.32 g/mol — https://evorxtechnologies.com/products/glutathione
+- P21 (P021) — CAS 1246751-68-7; formula C27H42N6O8; MW 578.66 g/mol — https://evorxtechnologies.com/products/p21
+- Pinealon — CAS 175175-23-2; formula C15H26N6O8; MW 418.40 g/mol — https://evorxtechnologies.com/products/pinealon
+- PNC-27 — CAS 1159861-00-3; formula C188H293N53O44S; MW 4031.73 g/mol — https://evorxtechnologies.com/products/pnc-27
+- PTD-DBM — CAS 1609454-11-6; formula C124H225N61O28S2; MW 3082.64 g/mol — https://evorxtechnologies.com/products/ptd-dbm
+- Thymalin — CAS 78922-62-0; formula C33H54N12O15; MW 858.90 g/mol — https://evorxtechnologies.com/products/thymalin
+- Vesugen — CAS 204271-66-9; formula C15H26N4O8; MW 390.39 g/mol — https://evorxtechnologies.com/products/vesugen
+- ACTH 1-39 — CAS 12279-41-3; formula C207H308N56O58S; MW 4541.07 g/mol — https://evorxtechnologies.com/products/acth-1-39
+- ACE-031 — CAS 1169766-01-1; formula C3418H5188N928O1062S38; MW 77489.89 g/mol — https://evorxtechnologies.com/products/ace-031
+- MK-677 (Ibutamoren) — CAS 159634-47-6; formula C27H36N4O5S; MW 528.66 g/mol — https://evorxtechnologies.com/products/mk-677
+- HGH Fragment 176-191 — CAS 66004-57-7; formula C80H127N23O24S2; MW 1859.15 g/mol — https://evorxtechnologies.com/products/hgh-fragment-176-191
+- HGH 191AA — CAS 12629-01-5; formula N/A (191-aa protein); MW 22124.00 g/mol — https://evorxtechnologies.com/products/hgh-191aa
+- HCG — CAS 9002-61-3; formula N/A (glycoprotein); MW 36000.00 g/mol — https://evorxtechnologies.com/products/hcg
+- HMG — CAS 61489-71-2; formula N/A (glycoprotein); MW 40000.00 g/mol — https://evorxtechnologies.com/products/hmg
+- EPO — CAS 11096-26-7; formula N/A (glycoprotein); MW 30400.00 g/mol — https://evorxtechnologies.com/products/epo
+- CJC-1295 (no DAC) + Ipamorelin Blend — CAS 863288-34-0 (CJC-1295 no DAC); 170851-70-4 (Ipamorelin); formula N/A (fixed-ratio blend); MW 4359.00 g/mol — https://evorxtechnologies.com/products/cjc-1295-no-dac-ipamorelin
+- Tesamorelin + Ipamorelin — CAS 218949-48-5 (Tesamorelin); 170851-70-4 (Ipamorelin); formula N/A (fixed-ratio blend); MW 4826.00 g/mol — https://evorxtechnologies.com/products/tesamorelin-ipamorelin
+- BPC-157 + TB-500 Blend — CAS 137525-51-0 (BPC 157); 885340-08-9 (TB500); formula N/A (fixed-ratio blend); MW 2309.00 g/mol — https://evorxtechnologies.com/products/bpc-157-tb500
+- Cagrilintide + Semaglutide — CAS 1415456-99-3 (Cagrilintide); 910463-68-2 (Semaglutide); formula N/A (fixed-ratio blend); MW 8500.00 g/mol — https://evorxtechnologies.com/products/cagrilintide-semaglutide
+- TB-500 Fragment — CAS N/A (research fragment); formula N/A (fragment); MW 900.00 g/mol — https://evorxtechnologies.com/products/tb-frag
+- MGF — CAS 12020-86-9; formula N/A (peptide); MW 5500.00 g/mol — https://evorxtechnologies.com/products/mgf
+- PEG-MGF — CAS N/A (PEGylated peptide); formula N/A (PEGylated peptide); MW 22000.00 g/mol — https://evorxtechnologies.com/products/peg-mgf
+- Follistatin 344 — CAS 80449-31-6; formula N/A (glycoprotein); MW 40000.00 g/mol — https://evorxtechnologies.com/products/follistatin-344
+- GDF-8 (Myostatin) — CAS 271597-12-7; formula N/A (protein); MW 25000.00 g/mol — https://evorxtechnologies.com/products/gdf-8
+- SLU-PP-332 — CAS 3032111-66-2; formula N/A (small molecule); MW 396.45 g/mol — https://evorxtechnologies.com/products/slu-pp-332
+- Snap-8 — CAS 868844-74-0; formula N/A (peptide); MW 888.00 g/mol — https://evorxtechnologies.com/products/snap-8
+- Matrixyl — CAS 214047-00-4; formula N/A (peptide); MW 802.00 g/mol — https://evorxtechnologies.com/products/matrixyl
+- Livagen — CAS 433257-50-2; formula C18H31N5O9; MW 461.47 g/mol — https://evorxtechnologies.com/products/livagen
+- Adamax — CAS N/A (bioregulator peptide); formula N/A (peptide); MW 1032.23 g/mol — https://evorxtechnologies.com/products/adamax
+- Bronchogen (pre-release) — CAS 857267-12-0; formula C18H30N4O9; MW 446.46 g/mol — https://evorxtechnologies.com/products/bronchogen
+- Cardiogen (pre-release) — CAS 857267-11-9; formula C18H31N7O9; MW 489.49 g/mol — https://evorxtechnologies.com/products/cardiogen
+- Cartalax (pre-release) — CAS 85806-95-7; formula C12H19N3O8; MW 333.30 g/mol — https://evorxtechnologies.com/products/cartalax
+- Cerebrolysin (pre-release) — CAS 12656-61-0; formula Mixture (peptides and free amino acids); MW N/A (peptide mixture) — https://evorxtechnologies.com/products/cerebrolysin
+- Cortagen (pre-release) — CAS 335591-03-2; formula C17H26N4O9; MW 430.41 g/mol — https://evorxtechnologies.com/products/cortagen
+- Crystagen (pre-release) — CAS N/A (CAS not assigned); formula C14H21N3O8; MW 359.34 g/mol — https://evorxtechnologies.com/products/crystagen
+- Dermorphin (pre-release) — CAS 77614-16-5; formula C40H50N8O10; MW 802.89 g/mol — https://evorxtechnologies.com/products/dermorphin
+- Pancragen (pre-release) — CAS N/A (CAS not assigned); formula C26H36N6O9; MW 576.61 g/mol — https://evorxtechnologies.com/products/pancragen
+- Prostamax (pre-release) — CAS 473578-47-1; formula C20H33N5O9; MW 487.51 g/mol — https://evorxtechnologies.com/products/prostamax
+- Testagen (pre-release) — CAS 1026993-38-3; formula C17H29N5O9; MW 447.44 g/mol — https://evorxtechnologies.com/products/testagen
+- GLOW Blend (pre-release) — CAS 137525-51-0 (BPC-157); 89030-95-5 (GHK-Cu); 885340-08-9 (TB-500); formula C62H98N16O22 + C14H24CuN6O4 + C38H68N10O14; MW 2712.50 g/mol — https://evorxtechnologies.com/products/glow
+- KLOW Blend (pre-release) — CAS 137525-51-0 (BPC-157); 89030-95-5 (GHK-Cu); 885340-08-9 (TB-500); 67727-97-3 (KPV); formula C62H98N16O22 + C14H24CuN6O4 + C38H68N10O14 + C16H30N4O4; MW 3054.94 g/mol — https://evorxtechnologies.com/products/klow
+- Retatrutide + Cagrilintide Blend (pre-release) — CAS 2381089-83-2 (Retatrutide); 1415456-99-3 (Cagrilintide); formula C221H342N46O68 + C194H312N54O59S2; MW 9140.49 g/mol — https://evorxtechnologies.com/products/retatrutide-cagrilintide
+- Retatrutide + Tirzepatide Blend (pre-release) — CAS 2381089-83-2 (Retatrutide); 2023788-19-2 (Tirzepatide); formula C221H342N46O68 + C225H348N48O68; MW 9544.95 g/mol — https://evorxtechnologies.com/products/retatrutide-tirzepatide
 
 ## Laboratory math
 
